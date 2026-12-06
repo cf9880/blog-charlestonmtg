@@ -1,6 +1,7 @@
 ---
 title: "Charleston Housing Market October 2026: Prices and Sales"
 date: 2026-11-10T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Charleston housing market October 2026: the median price rose 4.7% to $445,239 as sales slowed. See the CTAR numbers, James Island trends and buyer tips."
 tags: ["charleston housing market", "charleston sc", "market report", "james island", "home prices"]
 keywords: ["charleston housing market october 2026", "charleston sc home prices", "charleston home sales report", "james island home prices", "charleston real estate market"]
@@ -18,12 +19,12 @@ faq:
   - q: "How much do homes cost on James Island?"
     a: "CTAR reported a $770,000 median sales price for single-family homes on James Island in October 2026, up 3.6% from a year earlier, with homes selling in about 30 days."
   - q: "What are mortgage rates in Charleston today?"
-    a: "Rates are set nationally and vary by borrower. Mortgage News Daily's average 30-year fixed was 7.18% on November 9, 2026. Your rate depends on credit, down payment, and loan type."
+    a: "Rates are set nationally and vary by borrower. Mortgage News Daily said rates reached their lowest levels in more than a month on November 9, 2026. Your rate depends on credit, down payment, and loan type."
 ---
 
 **The Charleston housing market in October 2026 showed higher prices but fewer sales. The Charleston Trident Association of REALTORS® (CTAR) reported a median sales price of $445,239, up 4.7% from October 2025, while closed sales fell 6.2% to 1,312. Inventory was steady at 3.6 months of supply, a fairly balanced market.**
 
-CTAR's October report, current as of November 9, 2026, gives the first look at how the Lowcountry handled a month when mortgage rates sat above 7%. Here's what the numbers say and what they mean if you plan to buy or refinance before year-end.
+CTAR's October report, current as of November 9, 2026, gives the first look at how the Lowcountry handled a month when mortgage rates sat near their highs of the year. Here's what the numbers say and what they mean if you plan to buy or refinance before year-end.
 
 ## Key Takeaways
 
@@ -32,7 +33,7 @@ CTAR's October report, current as of November 9, 2026, gives the first look at h
 - **Supply is steady:** 5,582 homes for sale and 3.6 months of supply.
 - **Homes sold a bit faster:** 53 median days on market, versus 54 a year earlier.
 - **James Island stayed strong:** single-family median of $770,000, up 3.6%, in about 30 days.
-- **Rates are easing:** Freddie Mac's 30-year average fell to 7.18% on November 5, its third straight weekly drop.
+- **Rates are easing:** Freddie Mac's 30-year average fell on November 5, its third straight weekly drop.
 
 ## What Happened in the Charleston Housing Market in October 2026?
 
@@ -56,7 +57,7 @@ Year to date, closed sales are up 4.7% to 15,787, and the median price is up 2.3
 
 A few things likely played a role:
 
-- **Higher rates in October.** Freddie Mac's 30-year average was 7.40% on October 8 and 15, its highest of 2026, compared with about 6% early in the year. Higher payments tend to cool contract signings, which shows up in pending sales.
+- **Higher rates in October.** Freddie Mac's 30-year average hit its highest level of 2026 on October 8 and 15, well above where it started the year. Higher payments tend to cool contract signings, which shows up in pending sales.
 - **Fewer new listings.** New listings fell 11.7%, so buyers had fewer fresh choices.
 - **The mix of homes that sold.** The average price rose 11.5%, faster than the median, which suggests more higher-priced homes closed. A median can move because of what sells, not just because every home gained value.
 
@@ -78,14 +79,9 @@ With inventory down 16.7% and homes selling in about a month, James Island buyer
 
 ## What Do Mortgage Rates Mean for Charleston Buyers Right Now?
 
-Mortgage News Daily's daily index showed these averages on November 9, 2026:
+Mortgage News Daily's daily index showed rates at their lowest levels in more than a month on November 9, 2026. FHA and VA averages ran below the 30-year conventional index, and jumbo ran slightly above it.
 
-- 30-year fixed: **7.18%**
-- 30-year FHA: **6.82%**
-- 30-year VA: **6.83%**
-- 30-year jumbo: **7.37%**
-
-**Payment example:** On a home at October's $445,239 median with 10% down, the loan would be about $400,700. At 7.18%, principal and interest would be about $2,715 per month. At October's 7.40% peak, it would have been about $2,775, roughly $60 more. Taxes, insurance, flood coverage, and HOA dues are extra. These are illustrations, not quotes.
+**What it means for your payment:** On a home at October's $445,239 median with 10% down, the loan would be about $400,700. The early-November dip trims principal and interest a little compared with October's peak, but taxes, insurance, flood coverage, and HOA dues are extra and can matter just as much. A preapproval shows your real payment.
 
 For loans above the 2026 conforming limit of $832,750, which includes many James Island and Mount Pleasant homes, you'd be looking at jumbo financing.
 
@@ -128,7 +124,7 @@ CTAR reported a $770,000 median sales price for single-family homes on James Isl
 
 ### What are mortgage rates in Charleston today?
 
-Rates are set nationally and vary by borrower. Mortgage News Daily's average 30-year fixed was 7.18% on November 9, 2026. Your rate depends on credit, down payment, and loan type.
+Rates are set nationally and vary by borrower. Mortgage News Daily said rates reached their lowest levels in more than a month on November 9, 2026. Your rate depends on credit, down payment, and loan type.
 
 ## Talk With a Charleston Mortgage Team
 

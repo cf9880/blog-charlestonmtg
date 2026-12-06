@@ -1,6 +1,7 @@
 ---
 title: "HELOC in Charleston SC: How to Tap Your Home Equity in 2026"
 date: 2026-10-27T07:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Charleston homeowners: see how a HELOC works, how much you can borrow, today's HELOC rates, and when a home equity loan or cash-out refi fits better."
 tags: ["heloc", "home equity", "charleston sc", "refinance", "home improvement"]
 keywords: ["heloc charleston sc", "home equity loan charleston", "best heloc lender charleston", "how much can I borrow with a heloc", "heloc vs cash out refinance"]
@@ -14,16 +15,16 @@ faq:
   - q: "How much can I borrow with a HELOC in Charleston?"
     a: "Many lenders allow combined loans up to about 80% of your home's value, and some go to 85% to 90%. Subtract your mortgage balance from that amount to estimate your line."
   - q: "What is the average HELOC rate right now?"
-    a: "Bankrate reported a national average of 7.36% as of October 21, 2026, with offers from 3.99% to 11.85%. Your rate depends on credit, equity, and the lender."
+    a: "HELOC rates vary widely by lender and borrower. Bankrate's national average rose for a fifth straight week as of October 21, 2026. Your rate depends on credit, equity, and the lender."
   - q: "Will a HELOC change my first mortgage rate?"
     a: "No. A HELOC is a separate second loan, so your existing first mortgage and its rate stay the same."
   - q: "Is HELOC interest tax-deductible?"
     a: "Per IRS Publication 936, generally only if the funds are used to buy, build, or substantially improve the home that secures the loan, within the $750,000 debt limit. Check with a tax advisor."
   - q: "Should I get a HELOC or a cash-out refinance?"
-    a: "If your current rate is well below today's 30-year average of 7.33%, a HELOC or home equity loan usually keeps your costs lower. A cash-out refinance may make sense if your rate is already near today's rates."
+    a: "If your current rate is well below today's 30-year average, a HELOC or home equity loan usually keeps your costs lower. A cash-out refinance may make sense if your rate is already near today's rates."
 ---
 
-**A HELOC lets Charleston homeowners borrow against their equity without giving up a low first-mortgage rate. Most lenders let you borrow up to about 80% of your home's value, minus what you owe. The national average HELOC rate was 7.36% on October 21, 2026, according to Bankrate, and HELOC rates usually move with the Fed.**
+**A HELOC lets Charleston homeowners borrow against their equity without giving up a low first-mortgage rate. Most lenders let you borrow up to about 80% of your home's value, minus what you owe. The national average HELOC rate rose for five straight weeks through October 21, 2026, according to Bankrate, and HELOC rates usually move with the Fed.**
 
 With Charleston County single-family prices near $715,000, many local owners have built real equity. If you want to fund a renovation, storm hardening, or a big expense this fall, here's how to decide whether a HELOC is the right tool.
 
@@ -31,7 +32,7 @@ With Charleston County single-family prices near $715,000, many local owners hav
 
 - **Keep your low rate:** a HELOC is a second loan, so your first mortgage stays the same.
 - **Borrowing limit:** most lenders cap combined loans at about 80% of value; some go to 85%–90%.
-- **Rates are variable:** Bankrate's national average was 7.36% on October 21, 2026, after five straight weekly increases.
+- **Rates are variable:** Bankrate's national average rose for five straight weeks through October 21, 2026.
 - **Interest may be deductible** only if you use the money to buy, build, or substantially improve the home.
 - **Charleston equity is real:** Charleston County's September single-family median was $715,000, up 1.6% from a year ago.
 
@@ -69,11 +70,11 @@ Your actual line depends on the appraisal, your credit, your income and debts, a
 | Home equity loan | Usually fixed | You need one lump sum and want a set payment |
 | Cash-out refinance | New first mortgage | Your current rate is close to today's rates, or you need to pay off a large balance |
 
-With the average 30-year fixed at **7.33%** on October 26 (Mortgage News Daily), a cash-out refinance would replace your whole mortgage at today's rate. If your current rate is much lower, a second loan is usually the better math.
+With the average 30-year fixed still well above year-earlier levels in late October (Mortgage News Daily), a cash-out refinance would replace your whole mortgage at today's rate. If your current rate is much lower, a second loan is usually the better math.
 
 ## What Are HELOC Rates Doing Right Now?
 
-Bankrate's national average HELOC rate was **7.36%** as of October 21, 2026, with offers ranging from 3.99% to 11.85% depending on the lender and borrower. That was the fifth straight weekly increase ([Bankrate](https://www.bankrate.com/home-equity/heloc-rates/)). Most HELOCs are tied to the prime rate, which tends to follow the Federal Reserve. The Fed raised rates in September and meets again October 27–28, so ask any lender about rate caps and whether you can lock part of your balance at a fixed rate.
+Bankrate's national average HELOC rate rose for the fifth straight week as of October 21, 2026, and offers varied widely depending on the lender and borrower ([Bankrate](https://www.bankrate.com/home-equity/heloc-rates/)). Most HELOCs are tied to the prime rate, which tends to follow the Federal Reserve. The Fed raised rates in September and meets again October 27–28, so ask any lender about rate caps and whether you can lock part of your balance at a fixed rate.
 
 Demand is growing: Equifax reported HELOC originations through July 2026 were up 6.6% from a year earlier.
 
@@ -101,7 +102,7 @@ Many lenders allow combined loans up to about 80% of your home's value, and some
 
 ### What is the average HELOC rate right now?
 
-Bankrate reported a national average of 7.36% as of October 21, 2026, with offers from 3.99% to 11.85%. Your rate depends on credit, equity, and the lender.
+HELOC rates vary widely by lender and borrower. Bankrate's national average rose for a fifth straight week as of October 21, 2026. Your rate depends on credit, equity, and the lender.
 
 ### Will a HELOC change my first mortgage rate?
 
@@ -113,7 +114,7 @@ Per IRS Publication 936, generally only if the funds are used to buy, build, or 
 
 ### Should I get a HELOC or a cash-out refinance?
 
-If your current rate is well below today's 30-year average of 7.33%, a HELOC or home equity loan usually keeps your costs lower. A cash-out refinance may make sense if your rate is already near today's rates.
+If your current rate is well below today's 30-year average, a HELOC or home equity loan usually keeps your costs lower. A cash-out refinance may make sense if your rate is already near today's rates.
 
 ## Talk With Our Charleston Team
 

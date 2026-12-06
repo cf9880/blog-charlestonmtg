@@ -1,6 +1,7 @@
 ---
 title: "Summerville Christmas Parade 2026 and Buying in Flowertown"
 date: 2026-11-28T10:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "The Summerville Christmas Parade is Sunday, Dec. 13, 2026, at 2 p.m. downtown. Get parade tips, plus home prices and loan options for buying in Summerville SC."
 tags: ["summerville sc", "christmas parade", "holiday events", "dorchester county", "summerville homes", "first-time buyers"]
 keywords: ["summerville christmas parade 2026", "summerville sc christmas events", "buying a home in summerville sc", "summerville sc home prices", "dorchester county mortgage"]
@@ -68,7 +69,7 @@ In September 2026, CTAR reported a single-family median of **$392,000 in Dorches
 
 ### What would a payment look like?
 
-On a $392,000 home with 3.5% down, the loan would be about $378,280. *Illustrative only; your rate, taxes, insurance and mortgage insurance will change the payment.* Freddie Mac's 30-year average was 7.21% on November 25, 2026.
+On a $392,000 home with 3.5% down, the loan would be about $378,280. Your monthly payment would include principal and interest on that loan, plus property taxes, homeowners insurance and FHA mortgage insurance. *Your rate, taxes, insurance and mortgage insurance will change the payment, so a preapproval is the best way to see your real number.*
 
 ## Remember the 4% Property Tax Rate
 
@@ -108,4 +109,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

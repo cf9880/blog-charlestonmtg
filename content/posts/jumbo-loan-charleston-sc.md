@@ -1,6 +1,7 @@
 ---
 title: "Jumbo Loans in Charleston SC: 2026 Limits, Rates and Tips"
 date: 2026-11-12T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Need a jumbo loan in Charleston SC? See the 2026 conforming limit of $832,750, current jumbo rates, typical requirements and ways to compare your options."
 tags: ["jumbo loan", "charleston sc", "luxury homes", "conforming loan limit", "charleston real estate", "mortgage rates"]
 keywords: ["jumbo loan charleston sc", "charleston jumbo mortgage", "2026 conforming loan limit south carolina", "jumbo loan requirements", "luxury home loan charleston"]
@@ -14,7 +15,7 @@ faq:
   - q: "How much down payment do I need for a jumbo loan?"
     a: "It depends on the lender and loan size. Many jumbo programs ask for 10% to 20% or more."
   - q: "Are jumbo loan rates higher than conforming rates?"
-    a: "Not always. On November 10, 2026, Mortgage News Daily's 30-year jumbo index was 7.40%, compared with 7.30% for its 30-year conforming index."
+    a: "Not always. On November 10, 2026, Mortgage News Daily's 30-year jumbo index was only slightly above its 30-year conforming index."
   - q: "Can I avoid a jumbo loan with a bigger down payment?"
     a: "Yes. If your down payment brings the loan to $832,750 or less, it can be a conforming loan instead of a jumbo loan."
   - q: "When will the 2027 conforming loan limits be announced?"
@@ -29,7 +30,7 @@ Charleston has plenty of homes above that line. The Charleston Trident Associati
 
 - **The 2026 conforming limit is $832,750** for a one-unit home in Charleston, Berkeley, and Dorchester Counties, per FHFA's baseline limit.
 - **Any loan above that amount is a jumbo loan,** not a home price above that amount.
-- **Jumbo rates were close to conforming rates** this week: 7.40% versus 7.30% on Mortgage News Daily's index on November 10, 2026.
+- **Jumbo rates were close to conforming rates** this week on Mortgage News Daily's index on November 10, 2026.
 - **Lenders set their own jumbo rules,** so comparing several lenders can make a real difference.
 - **A bigger down payment can keep you under the limit** and turn a jumbo into a conforming loan.
 
@@ -52,10 +53,10 @@ Here's an illustration. It's not a quote or approval:
 | Purchase price | $1,200,000 | $1,200,000 |
 | Down payment | $240,000 | $367,250 |
 | Loan amount | $960,000 (jumbo) | $832,750 (conforming) |
-| Example rate (MND index, Nov. 10) | 7.40% | 7.30% |
-| Principal and interest | About $6,647/month | About $5,709/month |
+| Rate | Jumbo pricing, slightly higher on Nov. 10 | Conforming pricing |
+| Monthly principal and interest | Higher, on a bigger loan | Lower, on a smaller loan |
 
-Taxes, insurance, flood insurance, and any HOA dues are extra. Your actual rate depends on your credit, down payment, property type, and lender.
+Option B takes much more cash up front but keeps the loan at the conforming limit and lowers the monthly payment. Taxes, insurance, flood insurance, and any HOA dues are extra. Your actual rate depends on your credit, down payment, property type, and lender.
 
 ## What Are Typical Jumbo Loan Requirements?
 
@@ -72,14 +73,14 @@ Every lender is different, but many jumbo programs look at:
 
 Rates rose this week after a hotter-than-expected inflation report on November 10.
 
-| Measure | Latest reading |
+| Measure | Latest trend |
 |---|---|
-| MND 30-year jumbo (Nov. 10, 2026) | 7.40% |
-| MND 30-year fixed conforming (Nov. 10, 2026) | 7.30% |
-| MND 7/6 SOFR ARM (Nov. 10, 2026) | 6.80% |
-| Freddie Mac 30-year fixed (week of Nov. 5, 2026) | 7.18% |
+| MND 30-year jumbo (Nov. 10, 2026) | Slightly above conforming |
+| MND 30-year fixed conforming (Nov. 10, 2026) | Rose after the inflation report |
+| MND 7/6 SOFR ARM (Nov. 10, 2026) | Below the 30-year fixed |
+| Freddie Mac 30-year fixed (week of Nov. 5, 2026) | Third straight weekly decline before the jump |
 
-*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) and Freddie Mac PMMS. Market averages, not offers.*
+*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) and Freddie Mac PMMS. Market trends, not offers.*
 
 An **adjustable-rate mortgage (ARM)** has a fixed rate for a set period, such as seven years, and then adjusts. ARMs are more common on larger loans. They can make sense if you expect to sell or refinance before the fixed period ends, but your payment can rise later.
 
@@ -114,7 +115,7 @@ It depends on the lender and loan size. Many jumbo programs ask for 10% to 20% o
 
 ### Are jumbo loan rates higher than conforming rates?
 
-Not always. On November 10, 2026, Mortgage News Daily's 30-year jumbo index was 7.40%, compared with 7.30% for its 30-year conforming index.
+Not always. On November 10, 2026, Mortgage News Daily's 30-year jumbo index was only slightly above its 30-year conforming index.
 
 ### Can I avoid a jumbo loan with a bigger down payment?
 

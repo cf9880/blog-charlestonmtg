@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Company in Charleston SC? How to Choose"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Looking for the best mortgage company in Charleston SC? Get a lender checklist, Lowcountry market stats, loan options and refinance tips from Coastal Funding."
 tags: ["best mortgage company charleston sc", "mortgage lender charleston sc", "mortgage broker mount pleasant", "summerville sc home loans", "refinance charleston sc", "north charleston mortgage", "james island", "mortgage lender near me"]
 author: "Coastal Funding Corporation — Charleston"
@@ -19,7 +19,7 @@ faq:
   - q: "Do you offer home loans in Mount Pleasant, Summerville, and North Charleston?"
     a: "Yes. Coastal Funding helps buyers and homeowners across Charleston, Berkeley, and Dorchester counties, including Mount Pleasant, Summerville, North Charleston, James Island, West Ashley, Goose Creek, and Daniel Island, and throughout South Carolina."
   - q: "Is now a good time to refinance in Charleston?"
-    a: "For many homeowners, a rate-only refinance won't pay off with Freddie Mac's 30-year average at 7.32% on Oct. 22, 2026. Refinancing can still help to remove mortgage insurance, take cash out, or move from an adjustable to a fixed rate."
+    a: "For many homeowners, a rate-only refinance won't pay off with Freddie Mac's 30-year average well above year-earlier levels in late October 2026. Refinancing can still help to remove mortgage insurance, take cash out, or move from an adjustable to a fixed rate."
   - q: "How long does it take to close on a home in Charleston?"
     a: "Many financed purchases close in about 30 to 45 days. Flood insurance, historic-home inspections, and appraisal timing can add time, so get insurance quotes early."
 draft: false
@@ -33,7 +33,7 @@ Whether you're buying in Summerville, moving up in Mount Pleasant, or a current 
 
 - **Compare 3+ Loan Estimates** the same day; look at APR and fees, not just the rate.
 - **Market:** $425,000 median sales price in September 2026, up 0.7%; closed sales up 9.5% ([CTAR](https://ctarmls-public.stats.showingtime.com/docs/mmi/x/report)).
-- **Rates:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026.
+- **Rates:** Freddie Mac's 30-year average eased slightly in late October 2026 but stayed well above a year earlier.
 - **Jumbo territory:** loans above **$832,750** (2026 conforming limit) need jumbo financing.
 - **Flood insurance** can change your budget; quote it before you offer.
 
@@ -100,7 +100,7 @@ Buying a flood-zone or historic property? Read [Buying a Home in a Charleston Fl
 
 ## Refinancing in Charleston: what homeowners should know
 
-Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, up from 6.19% a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). For many Charleston homeowners, a rate-only refinance won't save money right now. It can still make sense to:
+Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). For many Charleston homeowners, a rate-only refinance won't save money right now. It can still make sense to:
 
 - **Remove FHA mortgage insurance** by moving to conventional once you have enough equity.
 - **Take cash out** for renovations, a raised foundation, or to consolidate higher-interest debt.
@@ -123,4 +123,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 *Sources: Freddie Mac PMMS, Oct. 22, 2026; Charleston Trident Association of Realtors September 2026 market reports (as of Oct. 9, 2026); FHFA 2026 conforming loan limits; Consumer Financial Protection Bureau; City of Charleston; South Carolina State Parks. Figures change; timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

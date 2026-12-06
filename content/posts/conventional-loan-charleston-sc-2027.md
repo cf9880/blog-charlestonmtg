@@ -1,6 +1,7 @@
 ---
 title: "Conventional Loan Charleston SC: 2027 Limits and Rules"
 date: 2026-12-01T06:40:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Conventional loan Charleston SC guide: the 2027 limit rises to $855,400 in Charleston, Berkeley and Dorchester. See down payment, PMI and credit basics."
 tags: ["conventional loan", "charleston sc", "2027 loan limits", "berkeley county", "dorchester county", "first-time home buyer"]
 keywords: ["conventional loan charleston sc", "2027 conforming loan limit charleston county", "conventional loan requirements south carolina", "pmi charleston", "3 percent down conventional loan"]
@@ -87,7 +88,7 @@ Neither is always better. A side-by-side quote shows the real difference in paym
 
 ## What Does a Conventional Loan Payment Look Like in Charleston?
 
-Using the October 2026 Charleston Trident median of $445,239 as an example, 10% down means a loan of about $400,700. At Freddie Mac's November 25, 2026 average of **7.21%**, principal and interest would be about **$2,720 a month**, before taxes, insurance and PMI. This is an illustration only, not a quote. Your rate and payment depend on your credit, down payment and loan terms.
+Using the October 2026 Charleston Trident median of $445,239 as an example, 10% down means a loan of about $400,700. Your monthly payment would include principal and interest on that loan, plus property taxes, homeowners insurance and PMI (because you'd have less than 20% down). Your rate and payment depend on your credit, down payment and loan terms, so a preapproval is the best way to see your real number.
 
 Don't forget **property taxes**. South Carolina assesses an owner-occupied primary home at 4% instead of 6%, which can lower your tax bill. Learn how to apply in our [Charleston County 4% property tax guide](/posts/charleston-county-property-tax-4-percent/).
 

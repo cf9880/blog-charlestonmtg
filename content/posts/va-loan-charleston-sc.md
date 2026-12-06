@@ -1,6 +1,7 @@
 ---
 title: "VA Loans in Charleston SC: Veterans Day 2026 Home Guide"
 date: 2026-11-01T18:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "VA loans in Charleston SC: 2026 funding fees, SC tax benefits for veterans, Lowcountry home prices, and Veterans Day events to enjoy this November."
 tags: ["va loan", "charleston sc", "veterans day", "military home buying", "lowcountry", "loan options"]
 keywords: ["va loan charleston sc", "charleston veterans day 2026", "va funding fee 2026", "south carolina veteran property tax exemption", "joint base charleston homes"]
@@ -31,7 +32,7 @@ This Veterans Day, we're saying thank you to the Lowcountry's military community
 - **Funding fee:** 2.15% for first use with less than 5% down, 1.5% with 5% down, and 1.25% with 10% or more.
 - **South Carolina perks:** military retirement pay is exempt from state income tax, and 100% permanently and totally disabled veterans may get a full property tax exemption on their home.
 - **Local market:** the Charleston-area median was $425,000 in September 2026, with 3.6 months of supply.
-- **Rates:** Mortgage News Daily's 30-year VA average was 6.91% on October 30, 2026.
+- **Rates:** Mortgage News Daily's 30-year VA average ran below the conventional 30-year in late October 2026.
 
 ## How Does a VA Loan Work in Charleston?
 
@@ -81,7 +82,7 @@ Single-family medians ranged from $392,000 in Dorchester County and $430,000 in 
 
 ## What Would a VA Payment Look Like?
 
-Say you buy a $425,000 home with no down payment on first use. The 2.15% funding fee adds about $9,138, for a loan of about $434,138. At 6.91% over 30 years, principal and interest would be about $2,862 a month, before taxes and insurance. If you're exempt from the funding fee, the payment drops to about $2,802. These are market averages for illustration, not a quote.
+Say you buy a $425,000 home with no down payment on first use. The 2.15% funding fee is usually added to the loan, so your loan amount, and your monthly principal and interest, would be a little higher than on the purchase price alone. If you're exempt from the funding fee, the loan and payment are lower. Taxes and insurance are extra, and a preapproval shows your real payment.
 
 Near the coast, check flood zones and insurance before you write an offer. Our [Charleston flood zone guide](/posts/charleston-flood-zone-home-buying/) explains what to ask.
 

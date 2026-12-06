@@ -1,6 +1,7 @@
 ---
 title: "Holiday Festival of Lights 2026: A James Island Guide"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Holiday Festival of Lights 2026 at James Island County Park: dates, hours, ticket prices, Santa visits and tips, plus what living on James Island is like."
 tags: ["charleston events", "james island", "holiday festival of lights", "charleston holidays", "living in charleston", "charleston sc"]
 keywords: ["Holiday Festival of Lights Charleston", "Holiday Festival of Lights 2026", "James Island County Park lights", "Charleston SC holiday events 2026", "living on James Island SC"]
@@ -79,7 +80,7 @@ If you're thinking about buying in the area, the market is still active this tim
 
 ## Can You Buy a Home During the Holidays?
 
-Yes, and some buyers find less competition in December. Mortgage rates are still above 7%: Freddie Mac's 30-year fixed average was 7.11% on November 12, 2026, and Mortgage News Daily's daily index was 7.46% on November 18, 2026. Rates change daily and depend on your situation.
+Yes, and some buyers find less competition in December. Mortgage rates are still elevated: Freddie Mac's 30-year fixed average eased to a seven-week low on November 12, 2026, while Mortgage News Daily's daily index stayed near recent highs in mid-November. Rates change daily and depend on your situation.
 
 Our [Charleston winter home buying guide](/posts/charleston-winter-home-buying-guide/) and our post on [closing on a Charleston home before the holidays](/posts/still-time-to-close-charleston-home-holidays-2026/) explain timelines and how to prepare.
 

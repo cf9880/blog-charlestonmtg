@@ -1,6 +1,7 @@
 ---
 title: "Mount Pleasant Christmas Light Parade 2026: Route and Tips"
 date: 2026-11-27T16:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "The Mount Pleasant Christmas Light Parade is Dec. 13, 2026, at 5:30 p.m. on Coleman Blvd. See the route, road closures, viewing tips and what homes cost nearby."
 tags: ["mount pleasant", "christmas parade", "holiday events", "mount pleasant homes", "charleston area", "jumbo loans"]
 keywords: ["mount pleasant christmas light parade 2026", "mount pleasant christmas parade route", "coleman boulevard parade road closures", "buying a home in mount pleasant sc", "mount pleasant home prices"]
@@ -113,4 +114,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

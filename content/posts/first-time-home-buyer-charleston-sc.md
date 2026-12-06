@@ -1,6 +1,7 @@
 ---
 title: "First-Time Home Buyer Charleston SC: 2026 Loans & Help"
 date: 2026-11-17T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "First-time home buyer in Charleston SC? See October 2026 prices, FHA, VA, USDA and conventional options, SC Housing assistance, and a step-by-step plan."
 tags: ["first-time home buyer", "Charleston SC", "down payment assistance", "FHA loan", "SC Housing", "James Island"]
 keywords: ["first-time home buyer Charleston SC", "Charleston first-time buyer programs", "down payment assistance Charleston SC", "buying first home in Charleston", "best mortgage company for Charleston SC home buyers"]
@@ -78,7 +79,7 @@ SC Housing programs are offered through its approved lending partners. Coastal F
 
 ## How Do Rates Affect a First-Time Buyer Budget?
 
-Freddie Mac's 30-year fixed average was **7.11%** on November 12, 2026, down for the fourth straight week. Mortgage News Daily's index showed **7.51%** for a top-tier 30-year scenario on November 16, 2026. These are national averages, not quotes. Your rate depends on credit, down payment, loan type and the property. A preapproval turns those averages into a real monthly payment.
+Freddie Mac's 30-year fixed average fell for the fourth straight week on November 12, 2026, while Mortgage News Daily's index climbed to its highest level in more than a month on November 16, 2026. These are national averages, not quotes. Your rate depends on credit, down payment, loan type and the property. A preapproval turns those averages into a real monthly payment.
 
 ## What Are the Steps to Buying Your First Charleston Home?
 

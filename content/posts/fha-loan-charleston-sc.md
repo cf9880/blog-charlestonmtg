@@ -1,7 +1,8 @@
 ---
 title: "FHA Loans in Charleston SC: 2026 Limits and Requirements"
 date: 2026-11-03T06:30:00-06:00
-description: "FHA loans in Charleston SC: 2026 loan limits for Charleston, Berkeley and Dorchester, down payment, MIP costs, condo rules and a sample monthly payment."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "FHA loans in Charleston SC: 2026 loan limits for Charleston, Berkeley and Dorchester, down payment, MIP costs, condo rules and how an FHA payment is built."
 tags: ["fha loan", "charleston sc", "first-time home buyers", "loan limits", "lowcountry"]
 keywords: ["fha loan charleston sc", "fha loan limit charleston county 2026", "fha requirements south carolina", "fha loan berkeley county", "fha condo charleston"]
 author: "Coastal Funding Corporation — Charleston"
@@ -31,7 +32,7 @@ FHA loans are insured by the Federal Housing Administration, part of HUD. Becaus
 - **Down payment:** 3.5% with a 580+ credit score, or 10% with a score from 500 to 579. Lenders may set higher minimums.
 - **Mortgage insurance:** 1.75% upfront plus an annual premium, often about 0.55% a year for 30-year loans with less than 5% down.
 - **Condos need FHA approval,** which matters in downtown Charleston and Mount Pleasant.
-- **FHA averaged 6.91%** on Mortgage News Daily's index for November 2, 2026, versus 7.27% for the 30-year conventional index.
+- **FHA rates ran below conventional rates** on Mortgage News Daily's index for November 2, 2026.
 
 ## What Are the 2026 FHA Loan Limits in Charleston?
 
@@ -74,18 +75,17 @@ With less than 10% down, annual MIP generally lasts for the life of the loan. Wi
 
 ## What Would an FHA Payment Look Like in Charleston?
 
-Here's an illustration for a $425,000 home with 3.5% down at an illustrative 6.91% rate:
+Here's how an FHA payment is built, using a $425,000 home with 3.5% down as an illustration:
 
-| Item | Amount |
+| Item | How it works |
 |---|---|
 | Down payment (3.5%) | $14,875 |
 | Base loan | $410,125 |
-| Upfront MIP (1.75%, financed) | $7,177 |
-| Total loan | $417,302 |
-| Principal and interest | About $2,751/month |
-| Annual MIP (0.55%) | About $188/month |
+| Upfront MIP (1.75%) | Usually financed into the loan, which raises the total loan amount |
+| Principal and interest | Based on the total loan, your rate and a 30-year term |
+| Annual MIP (often 0.55%) | Divided into 12 monthly installments and added to your payment |
 
-Property taxes, homeowners insurance, flood insurance, and HOA dues would be added. These figures are not quotes.
+Property taxes, homeowners insurance, flood insurance, and HOA dues would be added. Your rate and payment depend on your credit and loan terms, so ask for a Loan Estimate to see real numbers.
 
 ## Can I Use an FHA Loan on a Charleston Condo?
 

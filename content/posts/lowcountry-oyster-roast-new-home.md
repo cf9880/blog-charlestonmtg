@@ -1,6 +1,7 @@
 ---
 title: "Lowcountry Oyster Roast at Your New Charleston Home"
 date: 2026-11-28T14:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Host a Lowcountry oyster roast at your new Charleston home: SCDNR season dates, harvest rules, setup tips, and home features that make holiday hosting easy."
 tags: ["oyster roast", "lowcountry traditions", "holiday hosting", "charleston homes", "outdoor living", "new homeowners"]
 keywords: ["lowcountry oyster roast", "how to host an oyster roast", "sc oyster season 2026", "charleston homes with outdoor space", "holiday party new home charleston"]
@@ -113,4 +114,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

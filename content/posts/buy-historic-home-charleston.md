@@ -1,6 +1,7 @@
 ---
 title: "Buying a Historic Home in Charleston, SC: What to Know"
 date: 2026-10-21T06:35:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a historic home in Charleston SC? Learn about the Old and Historic District, the BAR, single houses, downtown prices, and jumbo financing."
 tags: ["charleston", "historic homes", "jumbo loans", "downtown charleston", "home buying tips"]
 keywords: ["historic home Charleston SC", "Charleston Board of Architectural Review", "Charleston single house", "jumbo loan Charleston"]
@@ -79,7 +80,7 @@ Sample sizes are small (13 single-family sales in September), so monthly numbers
 
 ### Jumbo Loans
 
-The 2026 baseline **conforming loan limit** for a one-unit home is **$832,750** in most of the country ([FHFA](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026)). Anything above that is a **jumbo loan**. Jumbo loans often need stronger credit, more cash reserves, and a larger down payment. Mortgage News Daily's 30-year jumbo index was 7.65% on October 20, 2026.
+The 2026 baseline **conforming loan limit** for a one-unit home is **$832,750** in most of the country ([FHFA](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026)). Anything above that is a **jumbo loan**. Jumbo loans often need stronger credit, more cash reserves, and a larger down payment. Mortgage News Daily's 30-year jumbo index ran a bit above conforming rates in October 2026.
 
 ### Conventional Loans
 

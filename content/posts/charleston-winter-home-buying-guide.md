@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Charleston This Winter: 2026 Holiday Guide"
 date: 2026-10-26T16:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking about buying a home in Charleston this winter? See holiday-season market data, today's mortgage rates, negotiation tips and Lowcountry events."
 tags: ["charleston", "charleston real estate", "winter home buying", "mortgage rates", "first-time buyers", "lowcountry"]
 keywords: ["buying a home in Charleston in winter", "Charleston SC holiday home buying", "Charleston real estate winter 2026", "Charleston mortgage rates", "best time to buy a house in Charleston"]
@@ -14,7 +15,7 @@ faq:
   - q: "Do Charleston home prices drop in the winter?"
     a: "Not much. The Charleston Trident median was $433,973 in December 2025, up 4.7% from December 2024. Winter's advantage is usually less competition and better terms, not a big price cut."
   - q: "What are mortgage rates in Charleston right now?"
-    a: "Rates are set nationally. Mortgage News Daily's 30-year fixed index was 7.33% on October 26, 2026, and Freddie Mac's weekly average was 7.32% on October 22. Your rate depends on credit, down payment and loan type."
+    a: "Rates are set nationally. In late October 2026, Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month, and Freddie Mac's weekly average eased slightly, though both stayed well above a year earlier. Your rate depends on credit, down payment and loan type."
   - q: "What can I negotiate when buying a home over the holidays?"
     a: "Common asks include seller-paid closing costs, a rate buydown, repairs, a flexible closing date, or appliances. Motivated winter sellers may be more open to these, but nothing is guaranteed."
   - q: "Can I close on a Charleston home before the end of the year?"
@@ -31,7 +32,7 @@ Here's what the numbers say, how today's mortgage rates fit in, and how to enjoy
 
 - **Less competition:** Charleston Trident homes averaged **56 days on market** in December 2025, up 12% from 50 days ([South Carolina REALTORS](https://scr.stats.showingtime.com/docs/rds/2025-12/x/report)).
 - **Prices held up:** The December 2025 median was **$433,973**, up 4.7% year over year. Don't expect a fire sale.
-- **Rates today:** Mortgage News Daily's 30-year fixed index was **7.33%** on Oct. 26, 2026, near its lowest level in more than a month.
+- **Rates today:** Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month on Oct. 26, 2026.
 - **Negotiate terms:** Motivated winter sellers may help with closing costs or a rate buydown.
 - **Start now:** A preapproval before Thanksgiving makes a December closing far more realistic.
 
@@ -66,8 +67,8 @@ That's a market where buyers can ask for things. For a fuller breakdown by count
 
 Rates are higher than a year ago but have eased this month:
 
-- **Mortgage News Daily (Oct. 26, 2026):** 30-year fixed **7.33%**, FHA **6.96%**, VA **6.98%**, jumbo **7.60%** ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd)).
-- **Freddie Mac (Oct. 22, 2026):** 30-year fixed **7.32%**, down from 7.40% a week earlier but up from 6.19% a year ago ([Freddie Mac](https://www.freddiemac.com/pmms)).
+- **Mortgage News Daily (Oct. 26, 2026):** The 30-year fixed was near a one-month low; FHA and VA ran a bit lower and jumbo a bit higher ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd)).
+- **Freddie Mac (Oct. 22, 2026):** The 30-year fixed average eased from a week earlier but stayed well above a year ago ([Freddie Mac](https://www.freddiemac.com/pmms)).
 
 Because rates move daily, ask about **locking your rate** once you're under contract. If a seller is willing to help, a **rate buydown** can lower your payment. A buydown is money paid at closing, often by the seller, to reduce your interest rate for the first few years or for the life of the loan.
 
@@ -128,7 +129,7 @@ Not much. The Charleston Trident median was $433,973 in December 2025, up 4.7% f
 
 ### What are mortgage rates in Charleston right now?
 
-Rates are set nationally. Mortgage News Daily's 30-year fixed index was 7.33% on October 26, 2026, and Freddie Mac's weekly average was 7.32% on October 22. Your rate depends on credit, down payment and loan type.
+Rates are set nationally. In late October 2026, Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month, and Freddie Mac's weekly average eased slightly, though both stayed well above a year earlier. Your rate depends on credit, down payment and loan type.
 
 ### What can I negotiate when buying a home over the holidays?
 

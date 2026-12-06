@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Summerville, SC: 2026 Buyer's Guide"
 date: 2026-12-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking of buying a home in Summerville, SC? See Dorchester County prices and inventory, local history and parks, and loan options for Summerville buyers."
 tags: ["summerville sc", "dorchester county", "charleston area homes", "home buying", "first-time home buyers", "lowcountry living"]
 keywords: ["buying a home in summerville sc", "summerville sc homes for sale market", "dorchester county sc housing market", "moving to summerville sc", "summerville sc mortgage"]
@@ -88,7 +89,7 @@ Coastal Funding is a mortgage broker, so we compare options from multiple lender
 - **VA loans:** With Joint Base Charleston nearby, many buyers are service members or veterans. Eligible borrowers may buy with no down payment.
 - **USDA loans:** Some rural parts of Dorchester County may qualify, but most of central Summerville likely won't. Eligibility depends on the exact address, so check USDA's eligibility map.
 
-**Rates as context:** Freddie Mac's 30-year fixed average was 7.21% on November 25, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That's a national market average, not a quote. In a slower market, a **seller-paid closing cost credit** or **temporary buydown** may be worth negotiating.
+**Rates as context:** Freddie Mac's 30-year fixed average dipped slightly in late November 2026 but stayed near recent highs ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That's a national market trend, not a quote. In a slower market, a **seller-paid closing cost credit** or **temporary buydown** may be worth negotiating.
 
 New to buying? Our [first-time home buyer guide for Charleston](/posts/first-time-home-buyer-charleston-sc/) walks through each step.
 

@@ -1,6 +1,7 @@
 ---
 title: "Charleston Holiday Parade 2026: Holy City Holiday Guide"
 date: 2026-11-27T11:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Charleston Holiday Parade 2026 is Dec. 6 at 3 p.m. See the route, Light the Lake, Marion Square tree lighting, new light shows, and tips for buying downtown."
 tags: ["charleston", "holiday parade", "christmas events", "holy city holiday", "downtown charleston", "charleston homes"]
 keywords: ["charleston holiday parade 2026", "holy city holiday 2026", "marion square tree lighting 2026", "light the lake colonial lake", "buying a home in downtown charleston"]
@@ -115,4 +116,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

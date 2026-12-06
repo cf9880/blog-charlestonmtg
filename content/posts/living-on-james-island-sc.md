@@ -1,6 +1,7 @@
 ---
 title: "Living on James Island SC: Homes, History & Holiday Lights"
 date: 2026-11-05T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Living on James Island SC: fall 2026 home prices in ZIP 29412, Fort Johnson and McLeod history, the Holiday Festival of Lights and tips for buying a home."
 tags: ["james island sc", "charleston neighborhoods", "holiday festival of lights", "charleston home buying", "lowcountry living"]
 keywords: ["living on james island sc", "james island sc homes for sale", "james island housing market", "buying a home on james island", "holiday festival of lights james island"]
@@ -65,12 +66,12 @@ For comparison with Mount Pleasant, West Ashley, and Summerville, see our [Charl
 
 ## How Much Do You Need to Buy on James Island?
 
-Here's an illustrative example using a $617,000 home and Mortgage News Daily's November 4, 2026, average 30-year fixed rate of 7.22%:
+Here's an illustrative example using a $617,000 home:
 
-- **20% down ($123,400):** Principal and interest of about $3,357 per month
-- **5% down ($30,850):** Principal and interest of about $3,987 per month, plus mortgage insurance
+- **20% down ($123,400):** A smaller loan and no private mortgage insurance on a conventional loan
+- **5% down ($30,850):** Less cash up front, but a larger loan, a higher monthly principal and interest payment, plus mortgage insurance
 
-Taxes, insurance, and any HOA dues are extra. These are examples, not quotes. Because the 2026 conforming loan limit in Charleston County is $832,750, many James Island homes can use conventional financing instead of a jumbo loan.
+Taxes, insurance, and any HOA dues are extra. A preapproval shows your actual payment. Because the 2026 conforming loan limit in Charleston County is $832,750, many James Island homes can use conventional financing instead of a jumbo loan.
 
 ## What Should Buyers Watch For on James Island?
 

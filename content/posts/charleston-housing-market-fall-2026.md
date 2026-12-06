@@ -1,6 +1,7 @@
 ---
 title: "Charleston Housing Market Fall 2026: Prices, Sales, Tips"
 date: 2026-10-21T06:05:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Charleston SC housing market fall 2026: September median price, sales, inventory and days on market, plus fall events and buyer tips for the Lowcountry."
 tags: ["charleston", "charleston real estate", "housing market", "mortgage rates", "lowcountry"]
 keywords: ["Charleston SC housing market", "Charleston home prices", "Charleston real estate fall 2026", "Lowcountry home sales"]
@@ -16,7 +17,7 @@ faq:
   - q: "Is it a buyer's or seller's market in Charleston?"
     a: "It's fairly balanced. There were 3.6 months of supply in September 2026, and sellers received 95.6% of their original list price on average, which leaves room for negotiation."
   - q: "What are mortgage rates in Charleston today?"
-    a: "Rates are set nationally. Freddie Mac's 30-year average was 7.40% the week of October 15, 2026. Your rate depends on your credit, down payment, and loan type."
+    a: "Rates are set nationally. Freddie Mac's 30-year average held near recent highs the week of October 15, 2026. Your rate depends on your credit, down payment, and loan type."
   - q: "What loan options are available for Charleston buyers?"
     a: "Coastal Funding Corporation offers conventional, FHA, VA, USDA, and jumbo loans for primary homes in South Carolina, plus DSCR loans for investment properties."
 ---
@@ -29,7 +30,7 @@ faq:
 - **Sales are up:** 1,538 closed sales, up 9.5%. Pending sales rose 7.9% to 1,400.
 - **More time to shop:** 55 days on market, up from 51 a year ago.
 - **Room to negotiate:** Sellers got 95.6% of original list price on average.
-- **Rates:** Freddie Mac's 30-year average was 7.40% the week of October 15, 2026.
+- **Rates:** Freddie Mac's 30-year average held near recent highs the week of October 15, 2026.
 
 ## What Is Happening in the Charleston Housing Market?
 
@@ -65,8 +66,8 @@ Nationally, the National Association of Realtors reported a median existing-home
 
 Rates are higher than a year ago:
 
-- **Freddie Mac (Oct. 15, 2026):** 30-year fixed at **7.40%**, versus 6.27% a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)).
-- **Mortgage News Daily (Oct. 20, 2026):** 30-year fixed index at **7.40%**, FHA at 7.02%, VA at 7.04%.
+- **Freddie Mac (Oct. 15, 2026):** The 30-year fixed average held steady near recent highs, well above a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)).
+- **Mortgage News Daily (Oct. 20, 2026):** The 30-year fixed index was close to Freddie Mac's average, with FHA and VA running slightly lower.
 
 With longer days on market, buyers may be able to ask sellers for **closing cost help** or a **rate buydown**. A buydown uses money, often from the seller, to lower your rate for the first years or for the life of the loan.
 
@@ -107,7 +108,7 @@ It's fairly balanced. There were 3.6 months of supply in September 2026, and sel
 
 ### What are mortgage rates in Charleston today?
 
-Rates are set nationally. Freddie Mac's 30-year average was 7.40% the week of October 15, 2026. Your rate depends on your credit, down payment, and loan type.
+Rates are set nationally. Freddie Mac's 30-year average held near recent highs the week of October 15, 2026. Your rate depends on your credit, down payment, and loan type.
 
 ### What loan options are available for Charleston buyers?
 

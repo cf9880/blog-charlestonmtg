@@ -1,6 +1,7 @@
 ---
 title: "Angel Oak and Johns Island SC: History, Visits and Homes"
 date: 2026-11-24T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Angel Oak on Johns Island SC: the tree's history, tips for a Thanksgiving-weekend visit, and October 2026 Johns Island home prices and loan options."
 tags: ["johns island sc", "angel oak", "charleston history", "charleston sc homes", "jumbo loans", "thanksgiving"]
 keywords: ["johns island sc homes", "angel oak tree history", "living on johns island sc", "johns island home prices 2026", "visit angel oak thanksgiving"]
@@ -87,7 +88,7 @@ Because prices sit near the conforming line, your loan amount shapes your option
 - **FHA and VA loans:** These can work for townhomes and lower-priced homes on the island. See our [VA loan Charleston SC guide](/posts/va-loan-charleston-sc/).
 - **Flood insurance:** Much of Johns Island is low-lying, and some homes require flood insurance. Read our [Charleston flood zone home buying guide](/posts/charleston-flood-zone-home-buying/) before you make an offer.
 
-Rates were higher heading into Thanksgiving week. Freddie Mac's 30-year fixed averaged 7.28% on November 19, 2026, per its [weekly survey](https://www.freddiemac.com/pmms).
+Rates were higher heading into Thanksgiving week. Freddie Mac's 30-year fixed average rose for a second straight week on November 19, 2026, per its [weekly survey](https://www.freddiemac.com/pmms).
 
 ## Frequently Asked Questions
 

@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home for Your Parents in Charleston SC: Loan Options"
 date: 2026-11-28T17:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Thinking of buying a home for your parents in Charleston SC? Learn Fannie Mae's family opportunity rule, loan options, tax questions and features to look for."
 tags: ["buying a home for parents", "charleston sc", "family opportunity mortgage", "aging in place", "conventional loans", "holiday planning"]
 keywords: ["buying a home for parents charleston", "family opportunity mortgage", "buy house for elderly parents", "fannie mae parent principal residence", "aging in place homes charleston"]
@@ -113,4 +114,4 @@ Call **(843) 212-6200** or visit [www.charlestonmtg.com](https://www.charlestonm
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. Event details are from organizers as of the dates shown and may change. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

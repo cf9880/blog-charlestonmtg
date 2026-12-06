@@ -1,6 +1,7 @@
 ---
 title: "Still Time to Close on a Charleston Home Before Year-End"
 date: 2026-11-15T07:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Still time to close on a Charleston home before year-end? Average closings take about 37 days, so a late-December move-in is realistic if you start now."
 tags: ["charleston home buying", "closing timeline", "holidays", "year-end", "James Island", "Charleston SC"]
 keywords: ["still time to close on a Charleston home", "buy a house in Charleston before year-end", "Charleston mortgage closing timeline", "move in before the holidays Charleston SC", "best mortgage company for Charleston SC home buyers"]
@@ -62,7 +63,7 @@ Our [October 2026 Charleston housing market](/posts/charleston-housing-market-oc
 
 Fewer competing buyers around the holidays can help, which is one theme of our [Charleston winter home buying guide](/posts/charleston-winter-home-buying-guide/). This post is about whether the remaining days in 2026 are enough to finish a mortgage.
 
-Freddie Mac's 30-year average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That is a national conventional average, not a quote.
+Freddie Mac's 30-year average fell to its lowest level in seven weeks on November 12, 2026. That is a national conventional average, not a quote.
 
 ## What Should You Do This Week?
 

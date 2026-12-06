@@ -1,6 +1,7 @@
 ---
 title: "Why Investors Buy Charleston Rentals With Coastal Funding"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do investors buy Charleston rentals with Coastal Funding? Compare DSCR and jumbo options, and review local rental rules with a Lowcountry broker."
 tags: ["charleston investors", "DSCR", "rental property", "jumbo loan", "Charleston SC", "investment property"]
 keywords: ["why investors buy Charleston rentals", "DSCR loan Charleston SC", "Charleston investment property mortgage", "buy a rental in Charleston SC", "jumbo DSCR Charleston"]
@@ -63,7 +64,7 @@ Treat legal use as a due-diligence item, just like title and insurance. Do not u
 - LLC documents if you will buy in an entity
 - A target down payment
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026. That survey covers owner-occupied, conforming loans, not investor pricing, which is typically higher. Use it as market context, then compare actual estimates.
+Freddie Mac's 30-year conventional average eased to a seven-week low on November 12, 2026. That survey covers owner-occupied, conforming loans, not investor pricing, which is typically higher. Use it as market context, then compare actual estimates.
 
 If you also own a home here and want to pull equity for a down payment, Coastal Funding offers HELOCs. See our [Charleston HELOC guide](/posts/heloc-charleston-sc-homeowners/).
 
@@ -101,4 +102,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker with a local offi
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Market figures cited are third-party data as of the dates shown. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Market figures cited are third-party data as of the dates shown. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

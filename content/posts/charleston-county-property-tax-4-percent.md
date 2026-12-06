@@ -1,6 +1,7 @@
 ---
 title: "Charleston County Property Tax: 4% Rate and Jan. 15 Deadline"
 date: 2026-11-26T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Charleston County property tax guide: 2026 bills are due Jan. 15, 2027. Learn how the 4% legal residence rate works, who qualifies and escrow effects."
 tags: ["charleston county property tax", "charleston sc", "4% legal residence", "homeowners", "property taxes", "escrow"]
 keywords: ["charleston county property tax", "4% legal residence exemption charleston", "charleston county property tax due date 2027", "south carolina 4% vs 6% assessment", "charleston homestead exemption"]
@@ -157,4 +158,4 @@ Our team at the James Island office can help you understand how taxes fit into y
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. This article is not tax or legal advice. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | (843) 212-6200 | www.charlestonmtg.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. This article is not tax or legal advice. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
