@@ -48,7 +48,7 @@ The [Charleston Trident Association of REALTORS® Monthly Indicators](https://ct
 
 What that means for you: prices are still rising, but more listings and fewer sales give buyers some room to negotiate. Our [October market report](/posts/charleston-housing-market-october-2026/) has the full breakdown.
 
-Nationally, the [National Association of REALTORS®](https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report) reported that first-time buyers made up **29%** of existing-home sales in October 2026, down from 32% a year earlier. You are not alone if the market feels tough, but many buyers are still getting it done.
+Nationally, the [National Association of REALTORS®](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales) reported that first-time buyers made up **29%** of existing-home sales in October 2026, down from 32% a year earlier. You are not alone if the market feels tough, but many buyers are still getting it done.
 
 ## Which Loans Work Best for First-Time Buyers in Charleston?
 

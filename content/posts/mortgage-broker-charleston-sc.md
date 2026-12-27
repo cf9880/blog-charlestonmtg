@@ -118,7 +118,7 @@ Ready to compare loan options for your Lowcountry home? Call Coastal Funding Cor
 
 **About Coastal Funding Corporation — Charleston:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering primary-residence loans in Florida, South Carolina, and Tennessee and DSCR investment-property loans nationwide.
 
-*Sources: Charleston Trident MLS November 2026 Monthly Indicators, current as of December 9, 2026, as summarized by [S.H. June Real Estate](https://www.shjune.com/blog/charleston-trident-real-estate-market-update-november-2026/); CFPB, Regulation Z, [12 CFR 1026.36](https://www.consumerfinance.gov/rules-policy/regulations/1026/36/) (loan originator compensation); FHFA, "FHFA Announces Conforming Loan Limit for 2027," November 2026; NMLS Consumer Access.*
+*Sources: Charleston Trident MLS November 2026 Monthly Indicators, current as of December 9, 2026, as summarized by [S.H. June Real Estate](https://www.shjune.com/blog/charleston-trident-real-estate-market-update-november-2026/); CFPB, Regulation Z, [12 CFR 1026.36](https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-E/section-1026.36) (loan originator compensation); FHFA, "FHFA Announces Conforming Loan Limit for 2027," November 2026; NMLS Consumer Access.*
 
 ---
 
